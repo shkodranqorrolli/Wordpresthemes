@@ -1,0 +1,459 @@
+/*
+Theme Name: ShkodraniFinal
+Author: DSTHEMES
+Author URI: DS THEMES
+Version: 1.0
+*/
+
+html {
+	padding: 0;
+	margin: 0;
+}
+
+body {
+	padding: 0;
+	margin: 0;
+	font-family: Arial, sans-serif;
+	font-size: 14px;
+	color: #333;
+}
+
+a:link,
+a:visited {
+	color: #006ec3;
+}
+
+p {
+	line-height: 1.65em;
+	margin: 0 0 1em 0;
+}
+
+h1, h2, h3, h4, h5, h6 {
+	margin: 0 0 1em 0;
+	font-weight: normal;
+}
+
+/* General Layout */
+div.container {
+	max-width: 920px;
+	margin: 0 auto;
+	padding-left: 20px;
+	padding-right: 20px;
+}
+
+/* Content Area */
+article.post {
+	border-bottom: 1px dotted #DDD;
+	margin-bottom: 20px;
+}
+
+article.post:last-of-type {
+	border-bottom: none;
+}
+
+/* Header */
+.site-header {
+	border-bottom: 1px solid #DDD;
+	margin-bottom: 20px;
+	padding: 30px 0 0 0;
+}
+
+.site-header h1 {
+	margin: 0;
+}
+
+.site-header h1 a:link,
+.site-header h1 a:visited {
+	text-decoration: none;
+}
+
+.site-header h5 {
+	margin: 0;
+}
+
+/* Standard Nav Menu */
+.site-nav ul {
+	margin: 0;
+	padding: 0;
+}
+
+.site-nav ul:before, .site-nav ul:after { content: ""; display: table; }
+.site-nav ul:after { clear: both; }
+.site-nav ul { *zoom: 1; }
+
+.site-nav ul li {
+	list-style: none;
+	float: left;
+}
+
+.site-nav ul li a:link,
+.site-nav ul li a:visited {
+	display: block;
+}
+
+/* Header Nav Menu */
+.site-header nav {
+	margin-top: 30px;
+}
+
+.site-header nav ul li {
+	margin-right: 5px;
+}
+
+.site-header nav ul li a:link,
+.site-header nav ul li a:visited {
+	padding: 10px 17px;
+	text-decoration: none;
+	border: 1px solid #DDD;
+	border-bottom: none;
+}
+
+.site-header nav ul li a:hover {
+	background-color: #ECECEC;
+}
+
+.site-header nav ul li.current-menu-item a:link,
+.site-header nav ul li.current-menu-item a:visited,
+.site-header nav ul li.current-page-ancestor a:link,
+.site-header nav ul li.current-page-ancestor a:visited {
+	font-weight: bold;
+	background-color: #006ec3;
+	color: #FFF;
+}
+
+/* Footer */
+.site-footer {
+	margin-top: 30px;
+	border-top: 1px solid #DDD;
+	font-size: 84%;
+}
+
+/* Footer Nav Menu */
+.site-footer nav {
+	margin: 30px 0 10px 0;
+}
+
+.site-footer nav ul li {
+	margin-right: 10px;
+	padding-right: 10px;
+	border-right: 1px solid #DDD;
+}
+
+.site-footer nav ul li:last-of-type {
+	border-right: none;
+}
+
+/* Page Layout */
+article.page h2 {
+	font-size: 225%;
+	margin-bottom: 15px;
+}
+
+/* Clearfix */
+.clearfix:before, .clearfix:after { content: ""; display: table; }
+.clearfix:after { clear: both; }
+.clearfix { *zoom: 1; }
+
+
+/* Two Column Title Layout */
+div.title-column {
+	width: 30%;
+	float: left;
+}
+
+div.text-column {
+	width: 70%;
+	float: right;
+}
+
+/* Info Box Styles */
+div.info-box {
+	width: 30%;
+	float: right;
+	margin: 0 0 30px 30px;
+	padding: 20px;
+	background-color: #EEE;
+}
+
+div.info-box h4 {
+	margin-bottom: 6px;
+}
+
+div.info-box p {
+	font-size: 85%;
+}
+
+/* Children Links */
+.children-links {
+	margin-bottom: 20px;
+	font-size: 80%;
+}
+
+.children-links a:link,
+.children-links a:visited {
+	text-decoration: none;
+	padding-bottom: 2px;
+}
+
+.children-links ul {
+	float: left;
+}
+
+.children-links li {
+	margin-right: 20px;
+}
+
+.children-links .parent-link {
+	float: left;
+	margin-right: 20px;
+	padding-right: 20px;
+	border-right: 1px solid #DDD;
+	font-size: 120%;
+	font-weight: bold;
+}
+
+.children-links .parent-link a:link,
+.children-links .parent-link a:visited {
+	color: #333;
+}
+
+.children-links .current_page_item a:link,
+.children-links .current_page_item a:visited {
+	border-bottom: 1px solid #DDD;
+	color: #333;
+	cursor: default;
+}
+
+/* Post Styles */
+.post h2 {
+	margin-bottom: 0;
+}
+
+p.post-info {
+	font-size: 87%;
+	color: #999;
+}
+
+p.post-info a:link,
+p.post-info a:visited {
+	color: #999;
+}
+
+
+/* Image Styles */
+img {
+	max-width: 100%;
+	height: auto;
+}
+
+.has-thumbnail {
+	position: relative;
+	padding-left: 200px;
+}
+
+.post-thumbnail {
+	position: absolute;
+	top: 0;
+	left: 0;
+}
+
+/* Search */
+div.hd-search {
+	float: right;
+}
+
+div.hd-search label {
+	position: absolute;
+	left: -9999px;
+}
+
+div.hd-search #searchsubmit {
+	background-color: #006ec3;
+	color: #FFF;
+	padding: 5px 14px;
+	border: none;
+	vertical-align: top;
+}
+
+div.hd-search #s {
+	vertical-align: top;
+	padding: 3px 0;
+}
+/* Recent Posts Sidebar */
+.recent-posts {
+    margin-top: 30px;
+    padding: 20px;
+    background-color: #f5f5f5;
+    border: 1px solid #ddd;
+}
+
+.recent-posts h3 {
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+.recent-posts ul {
+    padding-left: 20px;
+}
+
+.recent-posts ul li {
+    margin-bottom: 10px;
+}
+
+.recent-posts ul li a {
+    text-decoration: none;
+}
+
+.recent-posts ul li a:hover {
+    text-decoration: underline;
+}
+/* Two Column Layout */
+.content-layout {
+    width: 100%;
+}
+
+.main-content {
+    width: 68%;
+    float: left;
+}
+
+.sidebar-column {
+    width: 28%;
+    float: right;
+}
+
+/* Recent Posts Sidebar */
+.recent-posts {
+    padding: 20px;
+    background-color: #f5f5f5;
+    border: 1px solid #ddd;
+}
+
+.recent-posts h3 {
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+.recent-posts ul {
+    padding-left: 20px;
+}
+
+.recent-posts ul li {
+    margin-bottom: 10px;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 700px) {
+
+    .main-content,
+    .sidebar-column {
+        width: 100%;
+        float: none;
+    }
+
+    .sidebar-column {
+        margin-top: 25px;
+    }
+
+}
+
+
+/* SLIDER DESIGN - rreshti i shtuar per slider */
+.post-slider { /* rreshti i shtuar per slider */
+    position: relative; /* rreshti i shtuar per slider */
+    width: 100%; /* rreshti i shtuar per slider */
+    height: 350px; /* rreshti i shtuar per slider */
+    margin: 30px 0; /* rreshti i shtuar per slider */
+    overflow: hidden; /* rreshti i shtuar per slider */
+    border: 5px solid transparent; /* rreshti i shtuar per slider */
+    border-radius: 15px; /* rreshti i shtuar per slider */
+    background: linear-gradient(135deg, #eeeeee, #cccccc) padding-box, linear-gradient(135deg, #3498db, #8e44ad) border-box; /* rreshti i shtuar per slider */
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25); /* rreshti i shtuar per slider */
+    box-sizing: border-box; /* rreshti i shtuar per slider */
+} /* rreshti i shtuar per slider */
+.slider-container { /* rreshti i shtuar per slider */
+    width: 100%; /* rreshti i shtuar per slider */
+    height: 100%; /* rreshti i shtuar per slider */
+} /* rreshti i shtuar per slider */
+.slider-item { /* rreshti i shtuar per slider */
+    display: none; /* rreshti i shtuar per slider */
+    width: 100%; /* rreshti i shtuar per slider */
+    height: 100%; /* rreshti i shtuar per slider */
+    position: relative; /* rreshti i shtuar per slider */
+} /* rreshti i shtuar per slider */
+.slider-item.active { /* rreshti i shtuar per slider */
+    display: block; /* rreshti i shtuar per slider */
+} /* rreshti i shtuar per slider */
+.slider-item a { /* rreshti i shtuar per slider */
+    display: block; /* rreshti i shtuar per slider */
+    width: 100%; /* rreshti i shtuar per slider */
+    height: 100%; /* rreshti i shtuar per slider */
+} /* rreshti i shtuar per slider */
+.slider-image { /* rreshti i shtuar per slider */
+    display: block; /* rreshti i shtuar per slider */
+    width: 100%; /* rreshti i shtuar per slider */
+    height: 100%; /* rreshti i shtuar per slider */
+    object-fit: cover; /* rreshti i shtuar per slider */
+} /* rreshti i shtuar per slider */
+.slider-caption { /* rreshti i shtuar per slider */
+    position: absolute; /* rreshti i shtuar per slider */
+    bottom: 0; /* rreshti i shtuar per slider */
+    left: 0; /* rreshti i shtuar per slider */
+    width: 100%; /* rreshti i shtuar per slider */
+    padding: 25px; /* rreshti i shtuar per slider */
+    box-sizing: border-box; /* rreshti i shtuar per slider */
+    background: linear-gradient(transparent, rgba(0, 0, 0, 0.8)); /* rreshti i shtuar per slider */
+    color: #fff; /* rreshti i shtuar per slider */
+} /* rreshti i shtuar per slider */
+.slider-caption h2 { /* rreshti i shtuar per slider */
+    margin: 0; /* rreshti i shtuar per slider */
+    color: #fff; /* rreshti i shtuar per slider */
+    font-size: 26px; /* rreshti i shtuar per slider */
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.7); /* rreshti i shtuar per slider */
+} /* rreshti i shtuar per slider */
+.slider-prev, /* rreshti i shtuar per slider */
+.slider-next { /* rreshti i shtuar per slider */
+    position: absolute; /* rreshti i shtuar per slider */
+    top: 50%; /* rreshti i shtuar per slider */
+    transform: translateY(-50%); /* rreshti i shtuar per slider */
+    z-index: 5; /* rreshti i shtuar per slider */
+    width: 45px; /* rreshti i shtuar per slider */
+    height: 45px; /* rreshti i shtuar per slider */
+    padding: 0; /* rreshti i shtuar per slider */
+    border: 0; /* rreshti i shtuar per slider */
+    border-radius: 50%; /* rreshti i shtuar per slider */
+    background: rgba(0, 0, 0, 0.65); /* rreshti i shtuar per slider */
+    color: #fff; /* rreshti i shtuar per slider */
+    font-size: 28px; /* rreshti i shtuar per slider */
+    line-height: 45px; /* rreshti i shtuar per slider */
+    text-align: center; /* rreshti i shtuar per slider */
+    cursor: pointer; /* rreshti i shtuar per slider */
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.3); /* rreshti i shtuar per slider */
+} /* rreshti i shtuar per slider */
+.slider-prev { left: 15px; } /* rreshti i shtuar per slider */
+.slider-next { right: 15px; } /* rreshti i shtuar per slider */
+.slider-prev:hover, /* rreshti i shtuar per slider */
+.slider-next:hover { background: #3498db; } /* rreshti i shtuar per slider */
+.slider-dots { /* rreshti i shtuar per slider */
+    position: absolute; /* rreshti i shtuar per slider */
+    right: 20px; /* rreshti i shtuar per slider */
+    bottom: 15px; /* rreshti i shtuar per slider */
+    z-index: 6; /* rreshti i shtuar per slider */
+    display: flex; /* rreshti i shtuar per slider */
+    gap: 8px; /* rreshti i shtuar per slider */
+} /* rreshti i shtuar per slider */
+.slider-dot { /* rreshti i shtuar per slider */
+    width: 11px; /* rreshti i shtuar per slider */
+    height: 11px; /* rreshti i shtuar per slider */
+    padding: 0; /* rreshti i shtuar per slider */
+    border: 1px solid #fff; /* rreshti i shtuar per slider */
+    border-radius: 50%; /* rreshti i shtuar per slider */
+    background: transparent; /* rreshti i shtuar per slider */
+    cursor: pointer; /* rreshti i shtuar per slider */
+} /* rreshti i shtuar per slider */
+.slider-dot.active { background: #fff; } /* rreshti i shtuar per slider */
+@media (max-width: 600px) { /* rreshti i shtuar per slider */
+    .post-slider { height: 230px; } /* rreshti i shtuar per slider */
+    .slider-caption h2 { font-size: 18px; } /* rreshti i shtuar per slider */
+    .slider-prev, .slider-next { width: 35px; height: 35px; font-size: 22px; line-height: 35px; } /* rreshti i shtuar per slider */
+} /* rreshti i shtuar per slider */
